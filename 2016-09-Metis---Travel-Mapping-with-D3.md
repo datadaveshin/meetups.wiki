@@ -1,4 +1,4 @@
-## [Repo](https://github.com/andrewdblevins/travel-map)
+## [Repo](https://github.com/andrewdblevins/travel-map) used in the talk.
 
 ## Data Sources 
 - "Google takeout"
